@@ -378,6 +378,9 @@ a.lane h3, a.card h3{text-decoration:none}
   box-sizing:border-box}
 .foot-tel:hover{text-decoration:underline}
 
+/* Community Services: the six "who books us" lanes sit 3 by 2 on desktop (Chuck 12/10 go-live) */
+@media(min-width:900px){.lanes.six{grid-template-columns:repeat(3,1fr)}}
+
 
 /* energy pass 2026-09-11 */
 @media screen{
